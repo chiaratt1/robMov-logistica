@@ -6,6 +6,8 @@ Trabalho final da disciplina de Robótica Móvel (Proposta 3). Um gerente de fro
 - **KUKA youBot** (omnidirecional): A* + PD na posição e PID no ângulo
 - **Manta** (Ackermann): Hybrid A* + Pure Pursuit
 
+**Vídeo da simulação:** https://youtu.be/AZC8sjUlSis
+
 Cargas acima de 50 kg vão para o Manta; as demais vão para o Pioneer ou o youBot, escolhido pelo menor custo de rota.
 
 **Autores:** Enzo Minatti Chicatto Chiaratti, Henrique Kapulka Franco e João Antônio De Costa Guedes de Sousa Pinto
